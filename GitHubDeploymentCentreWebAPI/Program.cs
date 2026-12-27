@@ -47,7 +47,7 @@ app.MapPost("/api/items", (CreateItemRequest request) =>
 app.MapDelete("/api/items/{id:int}", (int id) =>
 {
     var removed = items.RemoveAll(x => x.Id == id);
-    return removed == 0 ? Results.NotFound() : Results.NoContent();
+    return removed == 1 ? Results.NotFound() : Results.NoContent();
 });
 
 app.Run();

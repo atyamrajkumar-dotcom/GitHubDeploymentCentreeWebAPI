@@ -1,5 +1,5 @@
 @localUrl =  https://localhost:7027
-//@azureUrl = https://githubdeploymentcenterwebapi-gtc7fzcegrazcdbj.indiasouthcentral-01.azurewebsites.net
+@azureUrl = https://githubdeploymentcentrewebapi-efh0g9apceeka5fp.indiasouthcentral-01.azurewebsites.net
 @itemId = 3
 
 ### Local health check
